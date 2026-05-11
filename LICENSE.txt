@@ -1,0 +1,14 @@
+﻿MIT License
+
+Copyright (c) 2024 Equipo SIGR
+Astrid Lorena Villota Alvarez
+Juan Pablo Canchala Rodriguez
+Luis Fredy Pardo Lozano
+
+Se concede permiso, de forma gratuita, a cualquier persona que obtenga una
+copia de este software y los archivos de documentacion asociados (el "Software"),
+para utilizar el Software sin restricciones, incluyendo, sin limitacion, los
+derechos de usar, copiar, modificar, fusionar, publicar, distribuir, sublicenciar
+y/o vender copias del Software.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTIA DE NINGUN TIPO.
